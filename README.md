@@ -100,19 +100,23 @@ Models evaluated:
 
 ```
 .
-├── phase1/
-│   └── eda_baseline.ipynb           # EDA, null analysis, baseline model
-├── phase2/
-│   ├── feature_engineering.ipynb    # Feature construction pipeline
-│   ├── baseline_models.ipynb        # LR, GBT, threshold tuning
-│   └── pipeline_optimization.ipynb  # Distributed pipeline tuning
-├── phase3/
-│   ├── modeling.ipynb               # PyTorch MLP, ablation, full dataset
-│   ├── weather_analysis.ipynb       # Weather delay deep-dive
-│   └── pipeline_databricks.ipynb    # PySpark vs. PyTorch comparison
-├── charts/                          # Model comparison and analysis plots
+├── notebooks/
+│   ├── data-pipeline/
+│   │   ├── Phase2.4_Pipeline_AssemblerOnly_ML_undersample.ipynb
+│   │   ├── Phase2.4_Pipeline_StandardScaler_ML_udersample.ipynb
+│   │   ├── Phase3.3_Feature_Engineering_under_sampling.ipynb
+│   │   ├── Phase3_EDA_Charts_v2.ipynb
+│   │   └── Phase4_2_Flight_Weather_Join_Pipeline.ipynb
+│   └── models/
+│       ├── phase2.5_modeling_GBT_undersample.ipynb
+│       ├── phase2.5_modeling_StandardScaler_LR_RF_undersample.ipynb
+│       ├── Phase3_MLP_Modeling.ipynb
+│       ├── Phase3_MLP_PyTorch.ipynb
+│       └── time for transformers.ipynb
+├── reports/
+│   └── Phase3_Report_Final.html
 └── presentations/
-    └── Phase3_Presentation.pdf
+    └── MayD(el)ay.pptx.pdf
 ```
 
 ---
