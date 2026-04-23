@@ -1,6 +1,7 @@
 # Flight Delay Prediction
 
-**UC Berkeley MIDS — W261 Machine Learning at Scale**
+**UC Berkeley MIDS — W261 Machine Learning at Scale**  
+Colton Hester · Kenzie Nguyen · Nitya Sree · Anne Hsu · Sai Sriya Mudigonda
 
 ---
 
